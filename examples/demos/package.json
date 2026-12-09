@@ -16,7 +16,7 @@
 	"dependencies": {
 		"@nekzus/liop": "workspace:*",
 		"tsx": "4.21.0",
-		"zod": "3.25.76"
+		"zod": "4.6.6"
 	},
 	"devDependencies": {
 		"typescript": "5.9.3",
